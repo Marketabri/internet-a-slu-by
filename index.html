@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zadanie – Internet a služby</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef2f7;
+    color: #1f2937;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+  header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #fff;
+    border-radius: 14px;
+    padding: 28px 28px 22px;
+    margin-bottom: 22px;
+  }
+  header .tag { font-size: 14px; opacity: .85; letter-spacing: .5px; text-transform: uppercase; }
+  header h1 { margin: 6px 0 8px; font-size: 32px; }
+  header p { margin: 0; opacity: .95; }
+  section {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06);
+  }
+  h2 { margin: 0 0 12px; font-size: 21px; color: #1e3a8a; }
+  ul { margin: 6px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .slides { display: grid; gap: 12px; }
+  .slide {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 14px;
+    border: 1px solid #dbe3ee;
+    border-radius: 10px;
+    padding: 14px 16px;
+    background: #f8fafc;
+  }
+  .num {
+    width: 52px; height: 52px; border-radius: 10px;
+    background: #2563eb; color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; font-weight: 700;
+  }
+  .slide.special .num { background: #0f766e; }
+  .slide h3 { margin: 2px 0 6px; font-size: 18px; }
+  .slide p { margin: 0 0 4px; }
+  .hint { font-size: 14px; color: #64748b; }
+  .box {
+    border-left: 4px solid #f59e0b;
+    background: #fffbeb;
+    padding: 12px 16px;
+    border-radius: 6px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { border: 1px solid #dbe3ee; padding: 8px 10px; text-align: left; }
+  th { background: #eff6ff; }
+  code { background: #f1f5f9; padding: 1px 6px; border-radius: 4px; }
+  footer { text-align: center; font-size: 13px; color: #64748b; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="tag">Zadanie – prezentácia</div>
+    <h1>Internet a služby</h1>
+    <p>Vytvor prezentáciu v PowerPointe, ktorá vysvetlí, čo je internet, ako funguje a aké služby nám ponúka.</p>
+  </header>
+
+  <section>
+    <h2>📋 Podmienky</h2>
+    <ul>
+      <li><strong>Počet snímok:</strong> presne 6 (podľa štruktúry nižšie).</li>
+      <li><strong>Obsah:</strong> spracovaný podľa zadaných podtém.</li>
+      <li><strong>Čitateľnosť:</strong> text musí byť dobre čitateľný.</li>
+      <li><strong>Zdroje:</strong> uvedené na poslednej snímke.</li>
+      <li><strong>Grafické spracovanie:</strong> prezentácia má byť pekne graficky spracovaná – dizajn je dôležitý.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>🖥️ Štruktúra prezentácie</h2>
+    <div class="slides">
+
+      <div class="slide special">
+        <div class="num">1</div>
+        <div>
+          <h3>Úvodná snímka</h3>
+          <p>Názov témy: <strong>Internet a služby</strong></p>
+          <p>Tvoje meno a priezvisko, trieda, dátum.</p>
+          <p class="hint">Môžeš pridať tematický obrázok na pozadie.</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="num">2</div>
+        <div>
+          <h3>Čo je internet a ako vznikol</h3>
+          <ul>
+            <li>Definícia internetu (celosvetová sieť počítačových sietí)</li>
+            <li>Stručná história: ARPANET, vznik WWW (Tim Berners-Lee)</li>
+            <li>Rozdiel medzi <strong>internetom</strong> a <strong>webom (WWW)</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="num">3</div>
+        <div>
+          <h3>Ako internet funguje a ako sa pripájame</h3>
+          <ul>
+            <li>IP adresa, doménové meno, DNS – na čo slúžia</li>
+            <li>Poskytovateľ internetu (ISP) – príklady na Slovensku</li>
+            <li>Druhy pripojenia: optika, DSL, Wi-Fi, mobilné dáta (4G/5G), satelit</li>
+          </ul>
+          <p class="hint">Tip: pridaj jednoduchú schému – počítač → router → ISP → internet → server.</p>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="num">4</div>
+        <div>
+          <h3>Služby internetu</h3>
+          <p>Vyber si <strong>aspoň 4</strong> služby a ku každej napíš, na čo slúži + príklad:</p>
+          <ul>
+            <li>WWW (webové stránky, prehliadače)</li>
+            <li>E-mail</li>
+            <li>Cloudové úložiská (OneDrive, Google Drive)</li>
+            <li>Streaming (video, hudba)</li>
+            <li>Komunikácia a sociálne siete (chat, videohovory)</li>
+            <li>Elektronické bankovníctvo, e-shopy</li>
+            <li>E-government (napr. slovensko.sk)</li>
+            <li>Online vzdelávanie (EduPage, Teams)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="num">5</div>
+        <div>
+          <h3>Výhody, riziká a bezpečnosť</h3>
+          <ul>
+            <li>2 – 3 výhody internetu</li>
+            <li>2 – 3 riziká (phishing, vírusy, falošné správy, závislosť, zneužitie osobných údajov)</li>
+            <li>Ako sa chrániť: silné heslá, dvojfaktorové overenie, aktualizácie, overovanie zdrojov</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slide special">
+        <div class="num">6</div>
+        <div>
+          <h3>Zdroje</h3>
+          <p>Zoznam všetkých zdrojov, ktoré si použil – webové stránky (celá adresa), knihy, učebnice.</p>
+          <p>Uveď aj zdroje obrázkov.</p>
+          <p class="hint">Ak si použil AI (ChatGPT, Copilot…), napíš to sem aj s tým, na čo si ju použil.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>📤 Odovzdanie</h2>
+    <div class="box">
+      <p><strong>Názov súboru:</strong> <code>Priezvisko_Meno_Internet.pptx</code></p>
+      <p><strong>Termín odovzdania:</strong> do 21. 12. 2026</p>
+      <p><strong>Kam odovzdať:</strong> nahraj do pridelenej domácej úlohy na EduPage</p>
+    </div>
+  </section>
+
+  <footer>Mgr. Markéta Brišová · Spojená škola Nižná</footer>
+
+</div>
+</body>
+</html>
